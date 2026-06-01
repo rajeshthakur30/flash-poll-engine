@@ -1,0 +1,81 @@
+{
+  "polls": [
+    {
+      "id": "d0b62b93-49e3-4e3f-beb1-77f8bcfbb5f0",
+      "question": "Is RCB win the IPL 2026 ??",
+      "category": "sports",
+      "created_at": "2026-05-31T10:33:33.614Z",
+      "options": [
+        {
+          "id": "fedef1f1-9e2f-4a76-a44e-708d9d320084",
+          "poll_id": "d0b62b93-49e3-4e3f-beb1-77f8bcfbb5f0",
+          "option_text": "Yes",
+          "vote_count": 2,
+          "percentage": 66.66666666666666
+        },
+        {
+          "id": "b5d8f4e3-a5f3-4571-8a20-4ea2a7f04bfb",
+          "poll_id": "d0b62b93-49e3-4e3f-beb1-77f8bcfbb5f0",
+          "option_text": "No",
+          "vote_count": 1,
+          "percentage": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "25e25227-9a6f-4481-9543-dd0200bb91a0",
+      "question": "Favourite Programing Language???",
+      "category": "other",
+      "created_at": "2026-05-31T10:29:51.225Z",
+      "options": [
+        {
+          "id": "518812dd-9ccc-495f-bb38-4a3ab5caebb9",
+          "poll_id": "25e25227-9a6f-4481-9543-dd0200bb91a0",
+          "option_text": "Python",
+          "vote_count": 1,
+          "percentage": 25
+        },
+        {
+          "id": "6470f0c6-2fd7-4b4f-b753-c051ee31b587",
+          "poll_id": "25e25227-9a6f-4481-9543-dd0200bb91a0",
+          "option_text": "Javascript",
+          "vote_count": 2,
+          "percentage": 50
+        },
+        {
+          "id": "0473e9dd-b0d1-41d8-9bd1-0c8bb3a9dacc",
+          "poll_id": "25e25227-9a6f-4481-9543-dd0200bb91a0",
+          "option_text": "Java",
+          "vote_count": 1,
+          "percentage": 25
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "e1ace29e-bb67-431c-8885-575c9610d20e",
+      "email": "rajeshthakur0905@gmail.com",
+      "name": "rajesh",
+      "password": "rajesh"
+    },
+    {
+      "id": "eb6f7845-9d08-4b43-a49c-173f0fb19420",
+      "email": "rupam12@gmail.com",
+      "name": "rupam",
+      "password": "ruashu"
+    },
+    {
+      "id": "83adc50f-fd13-47f0-862b-e995433358af",
+      "email": "rajeshthakur09@gmail.com",
+      "name": "raj",
+      "password": "RajeshThakur"
+    },
+    {
+      "id": "664a5bd9-bea0-477d-bb1d-8971ac73d480",
+      "email": "rajeshthakur009@gmail.com",
+      "name": "Raj",
+      "password": "rajesh1"
+    }
+  ]
+}
